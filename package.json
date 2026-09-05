@@ -36,12 +36,12 @@
         "lint:fix": "eslint --fix --ext .ts . && yarn fmt",
         "nuke": "shx rm -rf node_modules yarn.lock",
         "pages": "yarn docs && gh-pages --dist docs --dotfiles",
-        "prepare": "yarn build"
+        "prepare": "yarn build",
+        "test": "yarn build && node --test \"test/*.test.mjs\""
     },
     "dependencies": {
         "@solana/buffer-layout": "^4.0.0",
         "@solana/web3.js": "^1.32.0",
-        "bigint-buffer": "^1.1.5",
         "bignumber.js": "^9.0.1"
     },
     "devDependencies": {
